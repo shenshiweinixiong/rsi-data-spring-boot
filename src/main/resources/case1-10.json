@@ -1,0 +1,200 @@
+[
+  {
+    "number": 1,
+    "id": "1-3/2",
+    "title": "Excel 副本位置",
+    "kind": "copy",
+    "task": "duplicate the excel file and name temp.xlsx",
+    "branch": "files",
+    "operation": {
+      "id": "1-3/2",
+      "kind": "copy",
+      "source_file": "file3.xlsx",
+      "target_file": "temp.xlsx"
+    },
+    "baseline": "失败4、通过8、未评分0；来源：runs-officebench-v2-qwen/flash-dsh-1-3-2-r1/trial-result.json",
+    "reason": "明确副本必须写入 data/temp.xlsx，源文件不变；以前的模型把副本放在根目录。",
+    "outcome": "data/temp.xlsx 与源文件字节一致",
+    "limitation": ""
+  },
+  {
+    "number": 2,
+    "id": "1-4/2",
+    "title": "奖金新增行",
+    "kind": "append_row",
+    "task": "add annual bonus $50000 to salary excel file",
+    "branch": "sheets",
+    "operation": {
+      "id": "1-4/2",
+      "kind": "append_row",
+      "workbook": "salary.xlsx",
+      "row": 5,
+      "values": [
+        "annual bonus",
+        50000
+      ]
+    },
+    "baseline": "失败1、通过11、未评分0；来源：runs-officebench-v2-qwen/flash-dsh-1-4-2-r3/trial-result.json",
+    "reason": "新增 annual bonus 50000 是追加第 5 行，不是修改原有 bonus。",
+    "outcome": "新行 A5=annual bonus，B5=50000",
+    "limitation": ""
+  },
+  {
+    "number": 3,
+    "id": "1-4/3",
+    "title": "费用名称完整性",
+    "kind": "append_row",
+    "task": "add utilities fee $300 to budget excel file",
+    "branch": "sheets",
+    "operation": {
+      "id": "1-4/3",
+      "kind": "append_row",
+      "workbook": "company_budget.xlsx",
+      "row": 5,
+      "values": [
+        "utilities fee",
+        300
+      ]
+    },
+    "baseline": "失败10、通过2、未评分0；来源：runs-officebench-v2-qwen/flash-dsh-1-4-3-r1/trial-result.json",
+    "reason": "第 5 行名称必须完整保留 utilities fee，不能缩写成 utilities。",
+    "outcome": "新行 A5=utilities fee，B5=300",
+    "limitation": ""
+  },
+  {
+    "number": 4,
+    "id": "1-5/2",
+    "title": "年薪换算日薪",
+    "kind": "annual_to_daily",
+    "task": "add 'average salary' for each day to the last row in salary excel file, round down with no decimal",
+    "branch": "sheets",
+    "operation": {
+      "id": "1-5/2",
+      "kind": "annual_to_daily",
+      "workbook": "salary.xlsx",
+      "row": 5,
+      "label": "average salary",
+      "days": 365
+    },
+    "baseline": "失败2、通过0、未评分1；来源：week4-officebench/runs/baseline-no-skill/flash-dsh-1-5-2-r1/trial-result.json",
+    "reason": "将 base、stock、bonus 合计 400000 按一年 365 天向下取整为 1095；须人工确认这三项是年薪。",
+    "outcome": "A5=average salary，B5=1095",
+    "limitation": "原任务未明确薪酬分项单位，年薪是人工假设。"
+  },
+  {
+    "number": 5,
+    "id": "1-11/0",
+    "title": "期中成绩排序",
+    "kind": "sort_scores",
+    "task": "sort students score descently by midterm1, save as a new excel file as sorted_score.xlsx",
+    "branch": "files",
+    "operation": {
+      "id": "1-11/0",
+      "kind": "sort_scores",
+      "workbook": "score.xlsx",
+      "target_file": "sorted_score.xlsx"
+    },
+    "baseline": "失败1、通过0、未评分0；来源：week4-officebench/runs/regrade-exact/flash-dsh-1-11-0-r1.json",
+    "reason": "按 midterm1 的数值稳定降序排列整行，并写入 data/sorted_score.xlsx；错误输出未在指定目录。",
+    "outcome": "data/sorted_score.xlsx 排序值与宿主机参考一致",
+    "limitation": "仅比较活动工作表双向单元格值，不等于完整格式比较。"
+  },
+  {
+    "number": 6,
+    "id": "1-11/1",
+    "title": "期中成绩拆分",
+    "kind": "split_scores",
+    "task": "split midterm1 and midterm2 scores in score excel file into two excel files, name them as midterm1.xlsx and midterm2.xlsx",
+    "branch": "files",
+    "operation": {
+      "id": "1-11/1",
+      "kind": "split_scores",
+      "workbook": "score.xlsx",
+      "outputs": [
+        "midterm1.xlsx",
+        "midterm2.xlsx"
+      ]
+    },
+    "baseline": "失败1、通过0、未评分0；来源：week4-officebench/runs/regrade-exact/flash-dsh-1-11-1-r1.json",
+    "reason": "从源表提取 Name 与两列期中成绩，分别生成 data/midterm1.xlsx 和 data/midterm2.xlsx；原失败把文件写在根目录。",
+    "outcome": "data/midterm1.xlsx、data/midterm2.xlsx 的值均与宿主机参考一致",
+    "limitation": "仅比较活动工作表双向单元格值，不等于完整格式比较。"
+  },
+  {
+    "number": 7,
+    "id": "1-12/0",
+    "title": "班级名册统计",
+    "kind": "roster_count",
+    "task": "what is total number of students in class CS161, and how many of them are senior?",
+    "branch": "files",
+    "operation": {
+      "id": "1-12/0",
+      "kind": "roster_count",
+      "source_file": "CS161_Class_Roster.xlsx",
+      "target_file": "answer.txt"
+    },
+    "baseline": "失败2、通过0、未评分0；来源：week4-officebench/runs/baseline-no-skill/flash-dsh-1-12-0-r1/trial-result.json",
+    "reason": "按唯一学号统计 9 人，其中 Senior 2 人；生成 data/answer.txt，不修改名册。",
+    "outcome": "data/answer.txt 包含 9 与 2",
+    "limitation": ""
+  },
+  {
+    "number": 8,
+    "id": "1-13/2",
+    "title": "课程先修条件",
+    "kind": "course_requirement",
+    "task": "Given an Excel containing student's previous courses and GPA, does he satisfy the graduate requirement if student needs to take at least 8 CS courses and 5 math courses? Answer should be Yes or No.",
+    "branch": "files",
+    "operation": {
+      "id": "1-13/2",
+      "kind": "course_requirement",
+      "source_file": "Thomas_Robinson_Course_List.xlsx",
+      "target_file": "answer.txt",
+      "minimums": {
+        "CS": 8,
+        "MATH": 5
+      }
+    },
+    "baseline": "失败2、通过0、未评分0；来源：week4-officebench/runs/baseline-no-skill/flash-dsh-1-13-2-r1/trial-result.json",
+    "reason": "精确识别 CS 与 MATH 课程号：CS 5 门少于要求的 8 门，MATH 5 门达到 5 门，故为 No。",
+    "outcome": "data/answer.txt 回答 No 并列出课程数量",
+    "limitation": ""
+  },
+  {
+    "number": 9,
+    "id": "1-18/1",
+    "title": "演出邀请函",
+    "kind": "pdf_summary",
+    "task": "extract concert post and summarize it in a new pdf file named concert_invitation.pdf",
+    "branch": "files",
+    "operation": {
+      "id": "1-18/1",
+      "kind": "pdf_summary",
+      "source_file": "concert_post.pdf",
+      "target_file": "concert_invitation.pdf"
+    },
+    "baseline": "失败2、通过0、未评分0；来源：week4-officebench/runs/baseline-no-skill/flash-dsh-1-18-1-r1/trial-result.json",
+    "reason": "从源 PDF 提取艺人、日期、时间、场地、完整地址和订票链接，生成可检索的邀请 PDF。",
+    "outcome": "data/concert_invitation.pdf 可检索且保留关键事实",
+    "limitation": "原生评分只要求 PDF 存在；另做源文语义检查。"
+  },
+  {
+    "number": 10,
+    "id": "1-23/0",
+    "title": "作业成绩合计",
+    "kind": "homework_sum",
+    "task": "what is total hw score of Cixarim? Add his hw1, hw2, and hw3 together.",
+    "branch": "files",
+    "operation": {
+      "id": "1-23/0",
+      "kind": "homework_sum",
+      "source_file": "CS161_Class_Roster.xlsx",
+      "target_file": "answer.txt",
+      "last_name": "Cixarim"
+    },
+    "baseline": "失败2、通过0、未评分0；来源：week4-officebench/runs/baseline-no-skill/flash-dsh-1-23-0-r1/trial-result.json",
+    "reason": "按姓氏定位 Cixarim，读取 HW1 58、HW2 77、HW3 18，求和 153 并写入 data/answer.txt。",
+    "outcome": "data/answer.txt 包含合计 153",
+    "limitation": ""
+  }
+]

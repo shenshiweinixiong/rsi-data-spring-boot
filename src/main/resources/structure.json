@@ -1,0 +1,83 @@
+{
+  "nodes": [
+    {
+      "id": "locate",
+      "skill": "officebench.locate"
+    },
+    {
+      "id": "classify",
+      "skill": "officebench.intent"
+    },
+    {
+      "id": "files",
+      "skill": "officebench.file-action"
+    },
+    {
+      "id": "sheets",
+      "skill": "officebench.sheet-action"
+    },
+    {
+      "id": "path_guard",
+      "skill": "officebench.output-path-guard"
+    },
+    {
+      "id": "semantic_guard",
+      "skill": "officebench.semantic-guard"
+    },
+    {
+      "id": "native_guard",
+      "skill": "officebench.native-score"
+    },
+    {
+      "id": "commit",
+      "skill": "officebench.commit"
+    }
+  ],
+  "edges": [
+    {
+      "from": "locate",
+      "to": "classify",
+      "type": "serial"
+    },
+    {
+      "from": "classify",
+      "to": "files",
+      "type": "condition"
+    },
+    {
+      "from": "classify",
+      "to": "sheets",
+      "type": "condition"
+    },
+    {
+      "from": "files",
+      "to": "path_guard",
+      "type": "serial"
+    },
+    {
+      "from": "sheets",
+      "to": "path_guard",
+      "type": "serial"
+    },
+    {
+      "from": "path_guard",
+      "to": "semantic_guard",
+      "type": "parallel-readonly"
+    },
+    {
+      "from": "path_guard",
+      "to": "native_guard",
+      "type": "parallel-readonly"
+    },
+    {
+      "from": "semantic_guard",
+      "to": "commit",
+      "type": "join-all"
+    },
+    {
+      "from": "native_guard",
+      "to": "commit",
+      "type": "join-all"
+    }
+  ]
+}

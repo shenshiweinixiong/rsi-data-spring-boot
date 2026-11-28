@@ -1,0 +1,473 @@
+[
+  {
+    "number": 1,
+    "id": "1-3/2",
+    "status": "passed",
+    "beforePassed": false,
+    "afterPassed": true,
+    "events": [
+      {
+        "node": "locate",
+        "state": "passed"
+      },
+      {
+        "node": "classify",
+        "state": "passed"
+      },
+      {
+        "node": "sheets",
+        "state": "skipped"
+      },
+      {
+        "node": "files",
+        "state": "passed"
+      },
+      {
+        "node": "path_guard",
+        "state": "passed"
+      },
+      {
+        "node": "semantic_guard",
+        "state": "passed"
+      },
+      {
+        "node": "native_guard",
+        "state": "passed"
+      },
+      {
+        "node": "commit",
+        "state": "passed"
+      }
+    ],
+    "outputs": [
+      "data/temp.xlsx"
+    ],
+    "inputDigest": "3a885be169b79c8b",
+    "outputDigest": "ba12714b6aca7cc7",
+    "source": "既有本机 Next→Spring 类覆盖→Python 桥接的后测；仅发布脱敏摘要。原始模型轨迹未公开。"
+  },
+  {
+    "number": 2,
+    "id": "1-4/2",
+    "status": "passed",
+    "beforePassed": false,
+    "afterPassed": true,
+    "events": [
+      {
+        "node": "locate",
+        "state": "passed"
+      },
+      {
+        "node": "classify",
+        "state": "passed"
+      },
+      {
+        "node": "files",
+        "state": "skipped"
+      },
+      {
+        "node": "sheets",
+        "state": "passed"
+      },
+      {
+        "node": "path_guard",
+        "state": "passed"
+      },
+      {
+        "node": "semantic_guard",
+        "state": "passed"
+      },
+      {
+        "node": "native_guard",
+        "state": "passed"
+      },
+      {
+        "node": "commit",
+        "state": "passed"
+      }
+    ],
+    "outputs": [
+      "data/salary.xlsx"
+    ],
+    "inputDigest": "5759dfea8b827e07",
+    "outputDigest": "99262739ba19473e",
+    "source": "既有本机 Next→Spring 类覆盖→Python 桥接的后测；仅发布脱敏摘要。原始模型轨迹未公开。"
+  },
+  {
+    "number": 3,
+    "id": "1-4/3",
+    "status": "passed",
+    "beforePassed": false,
+    "afterPassed": true,
+    "events": [
+      {
+        "node": "locate",
+        "state": "passed"
+      },
+      {
+        "node": "classify",
+        "state": "passed"
+      },
+      {
+        "node": "files",
+        "state": "skipped"
+      },
+      {
+        "node": "sheets",
+        "state": "passed"
+      },
+      {
+        "node": "path_guard",
+        "state": "passed"
+      },
+      {
+        "node": "semantic_guard",
+        "state": "passed"
+      },
+      {
+        "node": "native_guard",
+        "state": "passed"
+      },
+      {
+        "node": "commit",
+        "state": "passed"
+      }
+    ],
+    "outputs": [
+      "data/company_budget.xlsx"
+    ],
+    "inputDigest": "5759dfea8b827e07",
+    "outputDigest": "636538720d90faf3",
+    "source": "既有本机 Next→Spring 类覆盖→Python 桥接的后测；仅发布脱敏摘要。原始模型轨迹未公开。"
+  },
+  {
+    "number": 4,
+    "id": "1-5/2",
+    "status": "passed",
+    "beforePassed": false,
+    "afterPassed": true,
+    "events": [
+      {
+        "node": "locate",
+        "state": "passed"
+      },
+      {
+        "node": "classify",
+        "state": "passed"
+      },
+      {
+        "node": "files",
+        "state": "skipped"
+      },
+      {
+        "node": "sheets",
+        "state": "passed"
+      },
+      {
+        "node": "path_guard",
+        "state": "passed"
+      },
+      {
+        "node": "semantic_guard",
+        "state": "passed"
+      },
+      {
+        "node": "native_guard",
+        "state": "passed"
+      },
+      {
+        "node": "commit",
+        "state": "passed"
+      }
+    ],
+    "outputs": [
+      "data/salary.xlsx"
+    ],
+    "inputDigest": "5759dfea8b827e07",
+    "outputDigest": "eca32b3f6ebb1087",
+    "source": "既有本机 Next→Spring 类覆盖→Python 桥接的后测；仅发布脱敏摘要。原始模型轨迹未公开。"
+  },
+  {
+    "number": 5,
+    "id": "1-11/0",
+    "status": "passed",
+    "beforePassed": false,
+    "afterPassed": true,
+    "events": [
+      {
+        "node": "locate",
+        "state": "passed"
+      },
+      {
+        "node": "classify",
+        "state": "passed"
+      },
+      {
+        "node": "sheets",
+        "state": "skipped"
+      },
+      {
+        "node": "files",
+        "state": "passed"
+      },
+      {
+        "node": "path_guard",
+        "state": "passed"
+      },
+      {
+        "node": "semantic_guard",
+        "state": "passed"
+      },
+      {
+        "node": "native_guard",
+        "state": "passed"
+      },
+      {
+        "node": "commit",
+        "state": "passed"
+      }
+    ],
+    "outputs": [
+      "data/sorted_score.xlsx"
+    ],
+    "inputDigest": "6012765323d0f5d4",
+    "outputDigest": "f00b0bb1e2287b89",
+    "source": "既有本机 Next→Spring 类覆盖→Python 桥接的后测；仅发布脱敏摘要。原始模型轨迹未公开。"
+  },
+  {
+    "number": 6,
+    "id": "1-11/1",
+    "status": "passed",
+    "beforePassed": false,
+    "afterPassed": true,
+    "events": [
+      {
+        "node": "locate",
+        "state": "passed"
+      },
+      {
+        "node": "classify",
+        "state": "passed"
+      },
+      {
+        "node": "sheets",
+        "state": "skipped"
+      },
+      {
+        "node": "files",
+        "state": "passed"
+      },
+      {
+        "node": "path_guard",
+        "state": "passed"
+      },
+      {
+        "node": "semantic_guard",
+        "state": "passed"
+      },
+      {
+        "node": "native_guard",
+        "state": "passed"
+      },
+      {
+        "node": "commit",
+        "state": "passed"
+      }
+    ],
+    "outputs": [
+      "data/midterm1.xlsx",
+      "data/midterm2.xlsx"
+    ],
+    "inputDigest": "6012765323d0f5d4",
+    "outputDigest": "9cd13f1cddf3e08f",
+    "source": "既有本机 Next→Spring 类覆盖→Python 桥接的后测；仅发布脱敏摘要。原始模型轨迹未公开。"
+  },
+  {
+    "number": 7,
+    "id": "1-12/0",
+    "status": "passed",
+    "beforePassed": false,
+    "afterPassed": true,
+    "events": [
+      {
+        "node": "locate",
+        "state": "passed"
+      },
+      {
+        "node": "classify",
+        "state": "passed"
+      },
+      {
+        "node": "sheets",
+        "state": "skipped"
+      },
+      {
+        "node": "files",
+        "state": "passed"
+      },
+      {
+        "node": "path_guard",
+        "state": "passed"
+      },
+      {
+        "node": "semantic_guard",
+        "state": "passed"
+      },
+      {
+        "node": "native_guard",
+        "state": "passed"
+      },
+      {
+        "node": "commit",
+        "state": "passed"
+      }
+    ],
+    "outputs": [
+      "data/answer.txt"
+    ],
+    "inputDigest": "f8ca92abf5860636",
+    "outputDigest": "492a23eb30a6a76c",
+    "source": "既有本机 Next→Spring 类覆盖→Python 桥接的后测；仅发布脱敏摘要。原始模型轨迹未公开。"
+  },
+  {
+    "number": 8,
+    "id": "1-13/2",
+    "status": "passed",
+    "beforePassed": false,
+    "afterPassed": true,
+    "events": [
+      {
+        "node": "locate",
+        "state": "passed"
+      },
+      {
+        "node": "classify",
+        "state": "passed"
+      },
+      {
+        "node": "sheets",
+        "state": "skipped"
+      },
+      {
+        "node": "files",
+        "state": "passed"
+      },
+      {
+        "node": "path_guard",
+        "state": "passed"
+      },
+      {
+        "node": "semantic_guard",
+        "state": "passed"
+      },
+      {
+        "node": "native_guard",
+        "state": "passed"
+      },
+      {
+        "node": "commit",
+        "state": "passed"
+      }
+    ],
+    "outputs": [
+      "data/answer.txt"
+    ],
+    "inputDigest": "9dad9758f64fffbc",
+    "outputDigest": "6796ced2789ace8e",
+    "source": "既有本机 Next→Spring 类覆盖→Python 桥接的后测；仅发布脱敏摘要。原始模型轨迹未公开。"
+  },
+  {
+    "number": 9,
+    "id": "1-18/1",
+    "status": "passed",
+    "beforePassed": false,
+    "afterPassed": true,
+    "events": [
+      {
+        "node": "locate",
+        "state": "passed"
+      },
+      {
+        "node": "classify",
+        "state": "passed"
+      },
+      {
+        "node": "sheets",
+        "state": "skipped"
+      },
+      {
+        "node": "files",
+        "state": "passed"
+      },
+      {
+        "node": "path_guard",
+        "state": "passed"
+      },
+      {
+        "node": "semantic_guard",
+        "state": "passed"
+      },
+      {
+        "node": "native_guard",
+        "state": "passed"
+      },
+      {
+        "node": "commit",
+        "state": "passed"
+      }
+    ],
+    "outputs": [
+      "data/concert_invitation.pdf"
+    ],
+    "inputDigest": "e1848b296719d65a",
+    "outputDigest": "3386efa9181a35c5",
+    "source": "既有本机 Next→Spring 类覆盖→Python 桥接的后测；仅发布脱敏摘要。原始模型轨迹未公开。"
+  },
+  {
+    "number": 10,
+    "id": "1-23/0",
+    "status": "passed",
+    "beforePassed": false,
+    "afterPassed": true,
+    "events": [
+      {
+        "node": "locate",
+        "state": "passed"
+      },
+      {
+        "node": "classify",
+        "state": "passed"
+      },
+      {
+        "node": "sheets",
+        "state": "skipped"
+      },
+      {
+        "node": "files",
+        "state": "passed"
+      },
+      {
+        "node": "path_guard",
+        "state": "passed"
+      },
+      {
+        "node": "semantic_guard",
+        "state": "passed"
+      },
+      {
+        "node": "native_guard",
+        "state": "passed"
+      },
+      {
+        "node": "commit",
+        "state": "passed"
+      }
+    ],
+    "outputs": [
+      "data/answer.txt"
+    ],
+    "inputDigest": "f8ca92abf5860636",
+    "outputDigest": "dec53745ecb64dbf",
+    "source": "既有本机 Next→Spring 类覆盖→Python 桥接的后测；仅发布脱敏摘要。原始模型轨迹未公开。"
+  }
+]
